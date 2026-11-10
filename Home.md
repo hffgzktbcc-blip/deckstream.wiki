@@ -2,6 +2,8 @@
 
 DeckStream is a self-hosted storage and launch system for playing PC games you already own on a Steam Deck. The phone companion queues a game from your library. The Deck mounts that game's folder over WebDAV, caches requested data locally, and launches it through umu and Proton. A compatible game folder can start without a full local copy. [Project README](https://github.com/hffgzktbcc-blip/deckstream/blob/4919033ffbc88cc4d817075da30bac670ead08cd/README.md)
 
+[Project homepage](https://hffgzktbcc-blip.github.io/deckstream/) · [Active delivery plan](https://github.com/hffgzktbcc-blip/deckstream/blob/main/PLAN.md)
+
 | Goal | Page |
 |---|---|
 | Try the companion locally or set up your server and Deck | [Getting Started](https://github.com/hffgzktbcc-blip/deckstream/wiki/Getting-Started) |

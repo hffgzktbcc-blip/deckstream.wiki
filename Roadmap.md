@@ -1,6 +1,6 @@
 # Roadmap
 
-The reviewed source tree has no dedicated roadmap file. This page records evidence gaps raised by the README and implementation. It assigns no delivery dates or maintainers. [Repository history](https://github.com/hffgzktbcc-blip/deckstream/commits/main/) · [Issues](https://github.com/hffgzktbcc-blip/deckstream/issues)
+The [active delivery plan](https://github.com/hffgzktbcc-blip/deckstream/blob/main/PLAN.md) tracks priorities and acceptance evidence. The table below records the evidence gaps behind those priorities.
 
 | Area | Recorded baseline | Evidence still needed |
 |---|---|---|
