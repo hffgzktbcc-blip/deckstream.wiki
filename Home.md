@@ -4,6 +4,8 @@ DeckStream is a self-hosted storage and launch system for playing PC games you a
 
 [Project homepage](https://hffgzktbcc-blip.github.io/deckstream/) · [Active delivery plan](https://github.com/hffgzktbcc-blip/deckstream/blob/main/PLAN.md)
 
+[Project homepage](https://hffgzktbcc-blip.github.io/deckstream/) · [Active delivery plan](https://github.com/hffgzktbcc-blip/deckstream/blob/main/PLAN.md)
+
 | Goal | Page |
 |---|---|
 | Try the companion locally or set up your server and Deck | [Getting Started](https://github.com/hffgzktbcc-blip/deckstream/wiki/Getting-Started) |
